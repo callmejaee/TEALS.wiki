@@ -10,7 +10,7 @@
 
 - Interpreted (Scripting) Languages
   - Lua
-  - Python
+  - [Python](ProgrammingLanguages/Python)
   - Julia
   - Bash
   - ZSH
