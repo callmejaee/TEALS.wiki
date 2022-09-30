@@ -17,6 +17,9 @@
   - R
 
 - Database Languages
+  - SQL
+
+- Web Design Languages
   - Markdown
   - HTML
   - CSS
